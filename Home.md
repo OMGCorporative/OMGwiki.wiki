@@ -1,1 +1,1 @@
-Welcome to the OMGwiki wiki!
+Welcome to the OMGwiki wiki! Lets see where we go from here.
